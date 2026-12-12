@@ -1,13 +1,13 @@
 name = "The Beyond - Isleweaver Addon"
-filename = "isleweaver-0.0.3b-InDev.jar"
+filename = "isleweaver-0.0.4-InDev-1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/erNCpdqn/versions/vsuc3Sww/isleweaver-0.0.3b-InDev.jar"
+url = "https://cdn.modrinth.com/data/erNCpdqn/versions/YEFYe24N/isleweaver-0.0.4-InDev-1.jar"
 hash-format = "sha512"
-hash = "3f034a81d22453ff7afcf7dd0060e85e0a1dc27e146e70fe0bb0aaa948c2ee0671006116a514353bdcff9a95e1bea3a1ab9596bdf4afad0e4783ff5a555071fe"
+hash = "d218f0d6aadcdaddb5a25e635fd19b89965dcaab53ff2abe9f036ed61706568b5071d7494c03071e4c4c95101af079afbf03d7812920001b9ff70327850f1b48"
 
 [update]
 [update.modrinth]
 mod-id = "erNCpdqn"
-version = "vsuc3Sww"
+version = "YEFYe24N"
