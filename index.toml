@@ -1300,17 +1300,17 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
-hash = "31135d68099785a089f03c458fb5d1e8060a4ccec81dd3b8c36ae34ea4b9c121"
+hash = "d8818f61290c3c9dfec723e8505ee24c8952437b3c3f02a0628350286cf5ae20"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "9ceebab8640099bd51b9ad88bbf2d3938772ba03a836c6f6e116ba33924541e7"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
 metafile = true
 
 [[files]]
